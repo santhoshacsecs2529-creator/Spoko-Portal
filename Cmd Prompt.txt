@@ -1,0 +1,13 @@
+"C:\Users\admin\OneDrive\Desktop\Spoko Portal\start_database.bat" ---> To Start the Database
+"C:\Users\admin\OneDrive\Desktop\Spoko Portal.\start_website.bat" ---> To Start the Website
+
+How to Make it ;
+
+1. Open Commond Prompt (2 Tabs)
+2. Paste Each command in Each Window
+
+
+அதை எப்படி செய்வது;
+
+1. Command Prompt திறக்கவும் (2 Tab)
+2. ஒவ்வொரு சாளரத்திலும்(Tab) ஒவ்வொரு கட்டளையை(Commond) ஒட்டவும்

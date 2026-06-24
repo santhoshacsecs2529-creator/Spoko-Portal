@@ -1,0 +1,262 @@
+{
+  "users": [
+    {
+      "id": "admin_1",
+      "name": "Administrator",
+      "phone": "8903366719",
+      "password": "admin@123",
+      "role": "admin",
+      "status": "active",
+      "avatar": "https://ui-avatars.com/api/?name=Admin&background=6366f1&color=fff",
+      "details": {}
+    },
+    {
+      "id": "admin_2",
+      "name": "Gokul",
+      "phone": "9080174617",
+      "password": "Spoko@2022",
+      "role": "admin",
+      "status": "active",
+      "avatar": "https://ui-avatars.com/api/?name=Gokul&background=6366f1&color=fff",
+      "details": {}
+    },
+    {
+      "id": "teacher_1",
+      "name": "Teacher Account",
+      "phone": "9876543210",
+      "password": "teacher@123",
+      "role": "teacher",
+      "status": "active",
+      "avatar": "https://ui-avatars.com/api/?name=Teacher&background=ec4899&color=fff",
+      "details": {}
+    },
+    {
+      "id": "t_rail",
+      "name": "Railways",
+      "phone": "Railways",
+      "password": "Spoko@2022",
+      "role": "teacher",
+      "status": "active",
+      "avatar": "https://ui-avatars.com/api/?name=Railways&background=random",
+      "details": {
+        "department": "Railways"
+      }
+    },
+    {
+      "id": "t_agni",
+      "name": "Agnipath",
+      "phone": "Agnipath",
+      "password": "Spoko@2022",
+      "role": "teacher",
+      "status": "active",
+      "avatar": "https://ui-avatars.com/api/?name=Agnipath&background=random",
+      "details": {
+        "department": "Agnipath"
+      }
+    },
+    {
+      "id": "t_tnusrb",
+      "name": "TNUSRB",
+      "phone": "TNUSRB",
+      "password": "Spoko@2022",
+      "role": "teacher",
+      "status": "active",
+      "avatar": "https://ui-avatars.com/api/?name=TNUSRB&background=random",
+      "details": {
+        "department": "TNUSRB"
+      }
+    },
+    {
+      "id": "t_tnpsc",
+      "name": "TNPSC",
+      "phone": "TNPSC",
+      "password": "Spoko@2022",
+      "role": "teacher",
+      "status": "active",
+      "avatar": "https://ui-avatars.com/api/?name=TNPSC&background=random",
+      "details": {
+        "department": "TNPSC"
+      }
+    },
+    {
+      "id": "t_ssc",
+      "name": "SSC GD",
+      "phone": "SSC GD",
+      "password": "Spoko@2022",
+      "role": "teacher",
+      "status": "active",
+      "avatar": "https://ui-avatars.com/api/?name=SSC&background=random",
+      "details": {
+        "department": "SSC GD"
+      }
+    },
+    {
+      "id": "student_demo",
+      "name": "John Sample",
+      "phone": "1234567890",
+      "email": "student@spoko.com",
+      "password": "password",
+      "role": "student",
+      "status": "active",
+      "avatar": "https://ui-avatars.com/api/?name=John+Sample&background=22c55e&color=fff",
+      "details": {
+        "department": "Railways",
+        "gender": "male"
+      },
+      "blockReason": null,
+      "blockType": null,
+      "blockedAt": null,
+      "activityLog": {
+        "type": "left",
+        "date": "2026-02-09T09:35:43.335Z"
+      }
+    },
+    {
+      "id": "1770541217469",
+      "name": "John",
+      "phone": "9874563210",
+      "password": "Password",
+      "role": "student",
+      "status": "active",
+      "avatar": "https://ui-avatars.com/api/?name=John&background=random",
+      "details": {
+        "fullName": "John",
+        "phone": "9874563210",
+        "password": "Password",
+        "email": "john@gmail.com",
+        "dob": "2006-02-01",
+        "gender": "male",
+        "collegeName": "KSR",
+        "degreeCompleted": "CS",
+        "cgpa": "8.5",
+        "hseSchool": "HSC",
+        "hsePercentage": "84",
+        "sslcSchool": "SSLC",
+        "sslcPercentage": "56",
+        "department": "Agnipath"
+      }
+    },
+    {
+      "id": "1770565034624",
+      "name": "Santhosh",
+      "phone": "9745716710",
+      "password": "email.123",
+      "role": "student",
+      "status": "active",
+      "avatar": "https://ui-avatars.com/api/?name=Santhosh&background=random",
+      "details": {
+        "fullName": "Santhosh",
+        "phone": "9745716710",
+        "password": "email.123",
+        "email": "m.s.nishanth790@gmail.com",
+        "dob": "2007-06-12",
+        "gender": "male",
+        "collegeName": "K.S.RANGASAMY COLLEGE OF ENGINEERING",
+        "degreeCompleted": "B.Tech",
+        "cgpa": "8.6",
+        "hseSchool": "Sri Krishna School ",
+        "hsePercentage": "85",
+        "sslcSchool": "Sri Krishna School ",
+        "sslcPercentage": "86.5",
+        "department": "TNPSC"
+      }
+    }
+  ],
+  "exams": [],
+  "questions": [],
+  "results": [
+    {
+      "id": 1770542454356,
+      "examId": 1770541947635,
+      "examTitle": "Sample",
+      "userId": "1770541217469",
+      "studentName": "John",
+      "score": 22,
+      "totalQuestions": 50,
+      "correctAnswers": 11,
+      "date": "2026-02-08T09:20:54.356Z"
+    },
+    {
+      "id": 1772813964388,
+      "examId": 1770541947635,
+      "examTitle": "Sample",
+      "userId": "1770541217469",
+      "studentName": "John",
+      "score": 0,
+      "totalQuestions": 50,
+      "correctAnswers": 0,
+      "date": "2026-03-06T16:19:24.388Z"
+    },
+    {
+      "id": 1772814168646,
+      "examId": 1770541947635,
+      "examTitle": "Sample",
+      "userId": "1770541217469",
+      "studentName": "John",
+      "score": 0,
+      "totalQuestions": 50,
+      "correctAnswers": 0,
+      "date": "2026-03-06T16:22:48.646Z"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "2026-02-08",
+      "records": {
+        "student_demo": "Present",
+        "1770541217469": "Present",
+        "1770565034624": "Present"
+      }
+    },
+    {
+      "id": "2026-02-09",
+      "records": {
+        "student_demo": "Present",
+        "1770541217469": "Present",
+        "1770565034624": "Present"
+      }
+    },
+    {
+      "id": "2026-02-11",
+      "records": {
+        "student_demo": "Present",
+        "1770541217469": "Present",
+        "1770565034624": "Present"
+      }
+    },
+    {
+      "id": "2026-02-12",
+      "records": {
+        "student_demo": "Present",
+        "1770541217469": "Present",
+        "1770565034624": "Present"
+      }
+    },
+    {
+      "id": "2026-02-18",
+      "records": {
+        "student_demo": "Present",
+        "1770541217469": "Present",
+        "1770565034624": "Present"
+      }
+    },
+    {
+      "id": "2026-02-27",
+      "records": {
+        "student_demo": "Present",
+        "1770541217469": "Present",
+        "1770565034624": "Present"
+      }
+    },
+    {
+      "id": "2026-03-06",
+      "records": {
+        "student_demo": "Present",
+        "1770541217469": "Present",
+        "1770565034624": "Present"
+      }
+    }
+  ],
+  "schedules": [],
+  "requests": []
+}
